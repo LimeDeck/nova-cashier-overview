@@ -8,7 +8,7 @@ use Laravel\Cashier\Subscription;
 class DatabaseSubscriptionsController extends Controller
 {
     /**
-     * @param $billableId
+     * @param  $billableId
      * @return array
      */
     public function show($billableId)
@@ -44,11 +44,11 @@ class DatabaseSubscriptionsController extends Controller
     protected function formatSubscription(Subscription $subscription)
     {
         return array_merge($subscription->toArray(), [
-            'plan'            => $subscription->stripe_price,
-            'ended'           => $subscription->ended(),
-            'canceled'        => $subscription->canceled(),
-            'active'          => $subscription->active(),
-            'on_trial'        => $subscription->onTrial(),
+            'plan' => $subscription->stripe_price,
+            'ended' => $subscription->ended(),
+            'canceled' => $subscription->canceled(),
+            'active' => $subscription->active(),
+            'on_trial' => $subscription->onTrial(),
             'on_grace_period' => $subscription->onGracePeriod(),
         ]);
     }
