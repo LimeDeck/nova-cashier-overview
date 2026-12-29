@@ -11,7 +11,7 @@ use Stripe\Subscription as StripeSubscription;
 class StripeSubscriptionsController extends Controller
 {
     /**
-     * @param $subscriptionId
+     * @param  $subscriptionId
      * @return array
      *
      * @throws \Stripe\Exception\ApiErrorException
@@ -35,7 +35,7 @@ class StripeSubscriptionsController extends Controller
     }
 
     /**
-     * @param $subscriptionId
+     * @param  $subscriptionId
      * @return \Illuminate\Http\JsonResponse
      *
      * @throws \Laravel\Cashier\Exceptions\SubscriptionUpdateFailure
@@ -51,7 +51,7 @@ class StripeSubscriptionsController extends Controller
     }
 
     /**
-     * @param $subscriptionId
+     * @param  $subscriptionId
      * @return \Illuminate\Http\JsonResponse
      */
     public function cancel($subscriptionId)
@@ -69,7 +69,7 @@ class StripeSubscriptionsController extends Controller
     }
 
     /**
-     * @param $subscriptionId
+     * @param  $subscriptionId
      * @return \Illuminate\Http\JsonResponse
      */
     public function resume($subscriptionId)
@@ -134,7 +134,7 @@ class StripeSubscriptionsController extends Controller
     }
 
     /**
-     * @param $invoices
+     * @param  $invoices
      * @return array
      */
     protected function formatInvoices($invoices)
