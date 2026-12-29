@@ -1,3 +1,7 @@
+# This package is archived and is no longer maintained!
+
+If you decide to maintain a fork, please reach out and I'll gladly share your repo here for people to use instead.
+
 # A Laravel Nova resource tool to manage your Cashier (Stripe) subscriptions
 
 [![Latest Version on Packagist](https://img.shields.io/packagist/v/limedeck/nova-cashier-overview.svg?style=flat-square)](https://packagist.org/packages/limedeck/nova-cashier-overview)
